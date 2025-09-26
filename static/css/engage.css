@@ -1,0 +1,6 @@
+.bsb-cta-1 {
+    background-image: url('{% static "assets/young-friends-looking-smartphone-street.jpg" %}');
+    background-size: cover; /* Adjust as needed */
+    background-repeat: no-repeat; /* Adjust as needed */
+    background-position: center center; /* Adjust as needed */
+}
